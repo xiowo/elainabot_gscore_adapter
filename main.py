@@ -29,7 +29,7 @@ __plugin_meta__ = {
     "name": "ElainaBot 早柚适配器",
     "author": "MortalCat",
     "description": "一个适用于ElainaBot的GScore适配器 ",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "license": "MIT",
 }
 
